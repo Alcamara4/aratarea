@@ -1,0 +1,1 @@
+Tenes que reemplazar la carpeta Client, esta todo ahi. Tenes que poner un par de comandos: https://chatgpt.com/share/69437a35-6a48-8012-ad15-d31e3187027e, Link del chat de ChatGPT. CREA LA BASE DE DATOS "Proyecto".
